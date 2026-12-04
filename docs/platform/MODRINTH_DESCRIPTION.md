@@ -30,7 +30,7 @@ BMP Translations — ресурспак, созданный командой BMP
 ### Minecraft 1.21.1
 
 <details>
-<summary>339 mods and add-ons | модов и дополнений</summary>
+<summary>344 mods and add-ons | модов и дополнений</summary>
 
 - Accessories Compat Layer
 - Actually Additions
@@ -207,6 +207,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Gaze
 - GeOre — [Modrinth](https://modrinth.com/mod/geore)
 - Getittogetherdrops
+- Grapplemod
 - GuideME — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/guideme) · [Modrinth](https://modrinth.com/mod/guideme)
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
@@ -236,6 +237,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - LibTooltips — [Modrinth](https://modrinth.com/mod/libtooltips)
 - Lionfishapi
 - Living Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things)
+- Livingwind
 - Lychee — [Modrinth](https://modrinth.com/mod/lychee)
 - Magic Coins
 - Magic Vibe Decorations
@@ -288,6 +290,8 @@ BMP Translations — ресурспак, созданный командой BMP
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
 - Rechiseled: Create — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create)
+- Reliable Recipes
+- Reliable Remover
 - Relics — [Modrinth](https://modrinth.com/mod/relics)
 - Rep AE2 Bridge
 - Repeatable Trial Vaults
@@ -355,6 +359,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Wavy Water — [Modrinth](https://modrinth.com/mod/waves)
 - Waystones — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waystones) · [Modrinth](https://modrinth.com/mod/waystones)
 - Wildernature
+- Windy — [Modrinth](https://modrinth.com/mod/windy)
 - Witcher Rpg
 - Wizard Tower
 - Wooden Bucket — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wooden-bucket)

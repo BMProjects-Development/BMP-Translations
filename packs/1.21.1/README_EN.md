@@ -1,6 +1,6 @@
 # Translated mods for Minecraft 1.21.1
 
-BMP Translations currently contains translations for 339 mods and add-ons on Minecraft 1.21.1.
+BMP Translations currently contains translations for 344 mods and add-ons on Minecraft 1.21.1.
 
 The list is generated from the resource-pack sources. A platform link is shown only when the project was found there.
 
@@ -179,6 +179,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Gaze
 - GeOre — [Modrinth](https://modrinth.com/mod/geore)
 - Getittogetherdrops
+- Grapplemod
 - GuideME — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/guideme) · [Modrinth](https://modrinth.com/mod/guideme)
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
@@ -208,6 +209,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - LibTooltips — [Modrinth](https://modrinth.com/mod/libtooltips)
 - Lionfishapi
 - Living Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things)
+- Livingwind
 - Lychee — [Modrinth](https://modrinth.com/mod/lychee)
 - Magic Coins
 - Magic Vibe Decorations
@@ -260,6 +262,8 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
 - Rechiseled: Create — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create)
+- Reliable Recipes
+- Reliable Remover
 - Relics — [Modrinth](https://modrinth.com/mod/relics)
 - Rep AE2 Bridge
 - Repeatable Trial Vaults
@@ -327,6 +331,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Wavy Water — [Modrinth](https://modrinth.com/mod/waves)
 - Waystones — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waystones) · [Modrinth](https://modrinth.com/mod/waystones)
 - Wildernature
+- Windy — [Modrinth](https://modrinth.com/mod/windy)
 - Witcher Rpg
 - Wizard Tower
 - Wooden Bucket — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wooden-bucket)

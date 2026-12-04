@@ -1,6 +1,6 @@
 # Переведённые моды для Minecraft 1.21.1
 
-BMP Translations содержит переводы для 339 модов и дополнений на Minecraft 1.21.1.
+BMP Translations содержит переводы для 344 модов и дополнений на Minecraft 1.21.1.
 
 Список создаётся автоматически из исходников ресурспака. Ссылка на площадку отображается только тогда, когда проект на ней найден.
 
@@ -179,6 +179,7 @@ BMP Translations содержит переводы для 339 модов и до
 - Gaze
 - GeOre — [Modrinth](https://modrinth.com/mod/geore)
 - Getittogetherdrops
+- Grapplemod
 - GuideME — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/guideme) · [Modrinth](https://modrinth.com/mod/guideme)
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
@@ -208,6 +209,7 @@ BMP Translations содержит переводы для 339 модов и до
 - LibTooltips — [Modrinth](https://modrinth.com/mod/libtooltips)
 - Lionfishapi
 - Living Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things)
+- Livingwind
 - Lychee — [Modrinth](https://modrinth.com/mod/lychee)
 - Magic Coins
 - Magic Vibe Decorations
@@ -260,6 +262,8 @@ BMP Translations содержит переводы для 339 модов и до
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
 - Rechiseled: Create — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create)
+- Reliable Recipes
+- Reliable Remover
 - Relics — [Modrinth](https://modrinth.com/mod/relics)
 - Rep AE2 Bridge
 - Repeatable Trial Vaults
@@ -327,6 +331,7 @@ BMP Translations содержит переводы для 339 модов и до
 - Wavy Water — [Modrinth](https://modrinth.com/mod/waves)
 - Waystones — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waystones) · [Modrinth](https://modrinth.com/mod/waystones)
 - Wildernature
+- Windy — [Modrinth](https://modrinth.com/mod/windy)
 - Witcher Rpg
 - Wizard Tower
 - Wooden Bucket — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wooden-bucket)

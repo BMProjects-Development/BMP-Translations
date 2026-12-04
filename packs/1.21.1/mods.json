@@ -1307,6 +1307,13 @@
       "resolved": false
     },
     {
+      "name": "Grapplemod",
+      "namespaces": [
+        "grapplemod"
+      ],
+      "resolved": false
+    },
+    {
       "name": "GuideME",
       "namespaces": [
         "guideme"
@@ -1523,6 +1530,13 @@
       ],
       "resolved": true,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/living-things"
+    },
+    {
+      "name": "Livingwind",
+      "namespaces": [
+        "livingwind"
+      ],
+      "resolved": false
     },
     {
       "name": "Lychee",
@@ -1915,6 +1929,20 @@
       ],
       "resolved": true,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rechiseled-create"
+    },
+    {
+      "name": "Reliable Recipes",
+      "namespaces": [
+        "reliable_recipes"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Reliable Remover",
+      "namespaces": [
+        "reliable_remover"
+      ],
+      "resolved": false
     },
     {
       "name": "Relics",
@@ -2409,6 +2437,14 @@
         "wildernature"
       ],
       "resolved": false
+    },
+    {
+      "name": "Windy",
+      "namespaces": [
+        "windy"
+      ],
+      "modrinth": "https://modrinth.com/mod/windy",
+      "resolved": true
     },
     {
       "name": "Witcher Rpg",
