@@ -1931,6 +1931,14 @@
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rechiseled-create"
     },
     {
+      "name": "Reese's Sodium Options",
+      "namespaces": [
+        "reeses-sodium-options"
+      ],
+      "modrinth": "https://modrinth.com/mod/reeses-sodium-options",
+      "resolved": true
+    },
+    {
       "name": "Reliable Recipes",
       "namespaces": [
         "reliable_recipes"
@@ -2166,6 +2174,21 @@
       "name": "Snowundertrees",
       "namespaces": [
         "snowundertrees"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Sodium",
+      "namespaces": [
+        "sodium"
+      ],
+      "modrinth": "https://modrinth.com/mod/sodium",
+      "resolved": true
+    },
+    {
+      "name": "Sodium Extras",
+      "namespaces": [
+        "sodium_extras"
       ],
       "resolved": false
     },

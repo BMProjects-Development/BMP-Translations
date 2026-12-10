@@ -1,6 +1,6 @@
 # Переведённые моды для Minecraft 1.21.1
 
-BMP Translations содержит переводы для 344 модов и дополнений на Minecraft 1.21.1.
+BMP Translations содержит переводы для 347 модов и дополнений на Minecraft 1.21.1.
 
 Список создаётся автоматически из исходников ресурспака. Ссылка на площадку отображается только тогда, когда проект на ней найден.
 
@@ -262,6 +262,7 @@ BMP Translations содержит переводы для 344 модов и до
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
 - Rechiseled: Create — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create)
+- Reese's Sodium Options — [Modrinth](https://modrinth.com/mod/reeses-sodium-options)
 - Reliable Recipes
 - Reliable Remover
 - Relics — [Modrinth](https://modrinth.com/mod/relics)
@@ -295,6 +296,8 @@ BMP Translations содержит переводы для 344 модов и до
 - Sky Archipelago
 - Snowrealmagic
 - Snowundertrees
+- Sodium — [Modrinth](https://modrinth.com/mod/sodium)
+- Sodium Extras
 - Sophisticated Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - Sophisticatedbackpacks
 - Sophisticatedcore

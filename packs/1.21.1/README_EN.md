@@ -1,6 +1,6 @@
 # Translated mods for Minecraft 1.21.1
 
-BMP Translations currently contains translations for 344 mods and add-ons on Minecraft 1.21.1.
+BMP Translations currently contains translations for 347 mods and add-ons on Minecraft 1.21.1.
 
 The list is generated from the resource-pack sources. A platform link is shown only when the project was found there.
 
@@ -262,6 +262,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
 - Rechiseled: Create — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create)
+- Reese's Sodium Options — [Modrinth](https://modrinth.com/mod/reeses-sodium-options)
 - Reliable Recipes
 - Reliable Remover
 - Relics — [Modrinth](https://modrinth.com/mod/relics)
@@ -295,6 +296,8 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Sky Archipelago
 - Snowrealmagic
 - Snowundertrees
+- Sodium — [Modrinth](https://modrinth.com/mod/sodium)
+- Sodium Extras
 - Sophisticated Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - Sophisticatedbackpacks
 - Sophisticatedcore

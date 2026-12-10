@@ -30,7 +30,7 @@ BMP Translations — ресурспак, созданный командой BMP
 ### Minecraft 1.21.1
 
 <details>
-<summary>344 mods and add-ons | модов и дополнений</summary>
+<summary>347 mods and add-ons | модов и дополнений</summary>
 
 - Accessories Compat Layer
 - Actually Additions
@@ -290,6 +290,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
 - Rechiseled: Create — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create)
+- Reese's Sodium Options — [Modrinth](https://modrinth.com/mod/reeses-sodium-options)
 - Reliable Recipes
 - Reliable Remover
 - Relics — [Modrinth](https://modrinth.com/mod/relics)
@@ -323,6 +324,8 @@ BMP Translations — ресурспак, созданный командой BMP
 - Sky Archipelago
 - Snowrealmagic
 - Snowundertrees
+- Sodium — [Modrinth](https://modrinth.com/mod/sodium)
+- Sodium Extras
 - Sophisticated Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - Sophisticatedbackpacks
 - Sophisticatedcore
