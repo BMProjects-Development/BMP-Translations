@@ -1,6 +1,6 @@
 # Translated mods for Minecraft 1.21.1
 
-BMP Translations currently contains translations for 347 mods and add-ons on Minecraft 1.21.1.
+BMP Translations currently contains translations for 357 mods and add-ons on Minecraft 1.21.1.
 
 The list is generated from the resource-pack sources. A platform link is shown only when the project was found there.
 
@@ -138,6 +138,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Enchdesc
 - Ender's Delight — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enders-delight)
 - EnderDrives — [Modrinth](https://modrinth.com/mod/enderdrives)
+- Endermanoverhaul
 - Enderzoology
 - Enhancedai
 - Entity Culling — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityculling) · [Modrinth](https://modrinth.com/mod/entityculling)
@@ -154,6 +155,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Fadingnightvision
 - Fancy Tab Sections — [Modrinth](https://modrinth.com/mod/fancytabsections)
 - Fancy World Animations [FWA] — [Modrinth](https://modrinth.com/mod/fwa)
+- Farm And Charm
 - Fastbench
 - Fastpaintings
 - Fieldguide
@@ -166,11 +168,14 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Ftbauxilium
 - Ftbbackups3
 - Ftbechoes
+- Ftbfiltersystem
+- Ftblibrary
 - Ftbmaterials
 - Ftbpc
 - Ftbquests
 - Ftbteambases
 - Ftbunearthed
+- Fullscreen Borderless — [Modrinth](https://modrinth.com/mod/borderless)
 - Functional Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/functional-storage)
 - Fusion — [Modrinth](https://modrinth.com/mod/fusion)
 - Fzzy Config
@@ -181,6 +186,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Getittogetherdrops
 - Grapplemod
 - GuideME — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/guideme) · [Modrinth](https://modrinth.com/mod/guideme)
+- Herbalbrews
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
 - Immersiveoverlays
@@ -188,6 +194,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Industrial Foregoing: Souls
 - InsaneLib — [Modrinth](https://modrinth.com/mod/insanelib)
 - Inventoryessentials
+- Iris Shaders — [Modrinth](https://modrinth.com/mod/iris)
 - Iron Furnaces — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces)
 - Iron Jetpacks — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks)
 - Irons Jewelry
@@ -297,6 +304,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Snowrealmagic
 - Snowundertrees
 - Sodium — [Modrinth](https://modrinth.com/mod/sodium)
+- Sodium Extra — [Modrinth](https://modrinth.com/mod/sodium-extra)
 - Sodium Extras
 - Sophisticated Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - Sophisticatedbackpacks
@@ -327,6 +335,8 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Trophymanager
 - Twilight Delight — [Modrinth](https://modrinth.com/mod/twilightdelight)
 - Ultimine — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine)
+- Undergarden
+- Variantsandventures
 - Vc Gliders
 - VillagerConfig — [Modrinth](https://modrinth.com/mod/villagerconfig)
 - Vista

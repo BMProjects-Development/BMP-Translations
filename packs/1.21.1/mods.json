@@ -1001,6 +1001,13 @@
       "resolved": true
     },
     {
+      "name": "Endermanoverhaul",
+      "namespaces": [
+        "endermanoverhaul"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Enderzoology",
       "namespaces": [
         "enderzoology"
@@ -1122,6 +1129,13 @@
       "resolved": true
     },
     {
+      "name": "Farm And Charm",
+      "namespaces": [
+        "farm_and_charm"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Fastbench",
       "namespaces": [
         "fastbench"
@@ -1211,6 +1225,20 @@
       "resolved": false
     },
     {
+      "name": "Ftbfiltersystem",
+      "namespaces": [
+        "ftbfiltersystem"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Ftblibrary",
+      "namespaces": [
+        "ftblibrary"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Ftbmaterials",
       "namespaces": [
         "ftbmaterials"
@@ -1244,6 +1272,14 @@
         "ftbunearthed"
       ],
       "resolved": false
+    },
+    {
+      "name": "Fullscreen Borderless",
+      "namespaces": [
+        "borderless"
+      ],
+      "modrinth": "https://modrinth.com/mod/borderless",
+      "resolved": true
     },
     {
       "name": "Functional Storage",
@@ -1323,6 +1359,13 @@
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/guideme"
     },
     {
+      "name": "Herbalbrews",
+      "namespaces": [
+        "herbalbrews"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Hooked",
       "namespaces": [
         "hooked"
@@ -1373,6 +1416,14 @@
         "inventoryessentials"
       ],
       "resolved": false
+    },
+    {
+      "name": "Iris Shaders",
+      "namespaces": [
+        "iris"
+      ],
+      "modrinth": "https://modrinth.com/mod/iris",
+      "resolved": true
     },
     {
       "name": "Iron Furnaces",
@@ -2186,6 +2237,14 @@
       "resolved": true
     },
     {
+      "name": "Sodium Extra",
+      "namespaces": [
+        "sodium-extra"
+      ],
+      "modrinth": "https://modrinth.com/mod/sodium-extra",
+      "resolved": true
+    },
+    {
       "name": "Sodium Extras",
       "namespaces": [
         "sodium_extras"
@@ -2406,6 +2465,20 @@
       ],
       "resolved": true,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine"
+    },
+    {
+      "name": "Undergarden",
+      "namespaces": [
+        "undergarden"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Variantsandventures",
+      "namespaces": [
+        "variantsandventures"
+      ],
+      "resolved": false
     },
     {
       "name": "Vc Gliders",

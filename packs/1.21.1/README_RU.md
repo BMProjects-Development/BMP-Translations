@@ -1,6 +1,6 @@
 # Переведённые моды для Minecraft 1.21.1
 
-BMP Translations содержит переводы для 347 модов и дополнений на Minecraft 1.21.1.
+BMP Translations содержит переводы для 357 модов и дополнений на Minecraft 1.21.1.
 
 Список создаётся автоматически из исходников ресурспака. Ссылка на площадку отображается только тогда, когда проект на ней найден.
 
@@ -138,6 +138,7 @@ BMP Translations содержит переводы для 347 модов и до
 - Enchdesc
 - Ender's Delight — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enders-delight)
 - EnderDrives — [Modrinth](https://modrinth.com/mod/enderdrives)
+- Endermanoverhaul
 - Enderzoology
 - Enhancedai
 - Entity Culling — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityculling) · [Modrinth](https://modrinth.com/mod/entityculling)
@@ -154,6 +155,7 @@ BMP Translations содержит переводы для 347 модов и до
 - Fadingnightvision
 - Fancy Tab Sections — [Modrinth](https://modrinth.com/mod/fancytabsections)
 - Fancy World Animations [FWA] — [Modrinth](https://modrinth.com/mod/fwa)
+- Farm And Charm
 - Fastbench
 - Fastpaintings
 - Fieldguide
@@ -166,11 +168,14 @@ BMP Translations содержит переводы для 347 модов и до
 - Ftbauxilium
 - Ftbbackups3
 - Ftbechoes
+- Ftbfiltersystem
+- Ftblibrary
 - Ftbmaterials
 - Ftbpc
 - Ftbquests
 - Ftbteambases
 - Ftbunearthed
+- Fullscreen Borderless — [Modrinth](https://modrinth.com/mod/borderless)
 - Functional Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/functional-storage)
 - Fusion — [Modrinth](https://modrinth.com/mod/fusion)
 - Fzzy Config
@@ -181,6 +186,7 @@ BMP Translations содержит переводы для 347 модов и до
 - Getittogetherdrops
 - Grapplemod
 - GuideME — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/guideme) · [Modrinth](https://modrinth.com/mod/guideme)
+- Herbalbrews
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
 - Immersiveoverlays
@@ -188,6 +194,7 @@ BMP Translations содержит переводы для 347 модов и до
 - Industrial Foregoing: Souls
 - InsaneLib — [Modrinth](https://modrinth.com/mod/insanelib)
 - Inventoryessentials
+- Iris Shaders — [Modrinth](https://modrinth.com/mod/iris)
 - Iron Furnaces — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces)
 - Iron Jetpacks — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks)
 - Irons Jewelry
@@ -297,6 +304,7 @@ BMP Translations содержит переводы для 347 модов и до
 - Snowrealmagic
 - Snowundertrees
 - Sodium — [Modrinth](https://modrinth.com/mod/sodium)
+- Sodium Extra — [Modrinth](https://modrinth.com/mod/sodium-extra)
 - Sodium Extras
 - Sophisticated Storage — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - Sophisticatedbackpacks
@@ -327,6 +335,8 @@ BMP Translations содержит переводы для 347 модов и до
 - Trophymanager
 - Twilight Delight — [Modrinth](https://modrinth.com/mod/twilightdelight)
 - Ultimine — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine)
+- Undergarden
+- Variantsandventures
 - Vc Gliders
 - VillagerConfig — [Modrinth](https://modrinth.com/mod/villagerconfig)
 - Vista
