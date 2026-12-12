@@ -1,0 +1,23 @@
+{
+  "borderless.config.video_settings_button": "Окно без рамок...",
+  "borderless.config.video_settings_button.tooltip": "Настройки окна без рамок для расширенных опций полноэкранного режима",
+  "borderless.config.title": "Настройки окна без рамок",
+  "borderless.config.apply": "Применить",
+  "borderless.config.enabled": "Включено",
+  "borderless.config.enabled.tooltip": "Включить/отключить режим окна без рамок",
+  "borderless.config.disabled.description": "Окно без рамок отключено, используется стандартный полноэкранный режим Minecraft.",
+  "borderless.config.fullscreen_mode": "Режим полноэкранного отображения",
+  "borderless.config.fullscreen_mode.best": "Лучший",
+  "borderless.config.fullscreen_mode.borderless": "Без рамок",
+  "borderless.config.fullscreen_mode.native": "Нативный",
+  "borderless.config.focus_loss": "При потере фокуса",
+  "borderless.config.focus_loss.do_nothing": "Оставить видимым",
+  "borderless.config.focus_loss.minimize": "Свернуть",
+  "borderless.config.focus_loss.switch_to_windowed": "Переключить в окно",
+  "borderless.config.changed": "Если полноэкранный режим применился неправильно, попробуйте перезапустить Minecraft. Если это не помогло, ваша операционная система может быть не полностью совместима.",
+  "borderless.best": "Автоматически выбирает лучший полноэкранный режим для текущей операционной системы. Этот режим является рекомендуемым.",
+  "borderless.borderless": "Полноэкранный режим без рамок, который устанавливает ширину и высоту окна в соответствии с видеорежимом монитора. Дополнительно убираются рамки окна для имитации полноэкранного режима.\n\nЭтот режим лучше всего подходит для Windows.",
+  "borderless.native.do_nothing": "Стандартный полноэкранный режим Minecraft, но окно всегда будет видимым при потере фокуса. В зависимости от операционной системы, окно может оставаться поверх других.\n\nЭтот режим лучше всего подходит для большинства дистрибутивов Linux с поддержкой X11.",
+  "borderless.native.minimize": "Стандартный полноэкранный режим Minecraft, который сворачивает окно при потере фокуса.\n\nЭтот режим лучше всего подходит для неизвестных операционных систем.",
+  "borderless.native.switch_to_windowed": "Стандартный полноэкранный режим Minecraft, но окно переключится в оконный режим, как только потеряет фокус."
+}
