@@ -123,6 +123,14 @@
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/all-the-tweaks"
     },
     {
+      "name": "Amendments",
+      "namespaces": [
+        "amendments"
+      ],
+      "modrinth": "https://modrinth.com/mod/amendments",
+      "resolved": true
+    },
+    {
       "name": "Angel Ring",
       "namespaces": [
         "angelring"
@@ -448,6 +456,13 @@
       "name": "Byg",
       "namespaces": [
         "byg"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Candlelight",
+      "namespaces": [
+        "candlelight"
       ],
       "resolved": false
     },
@@ -1381,6 +1396,13 @@
       "resolved": false
     },
     {
+      "name": "Immersivemessages",
+      "namespaces": [
+        "immersivemessages"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Immersiveoverlays",
       "namespaces": [
         "immersiveoverlays"
@@ -1586,6 +1608,20 @@
       "name": "Livingwind",
       "namespaces": [
         "livingwind"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Livingwind Balloons",
+      "namespaces": [
+        "livingwind_balloons"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Livingwind Instruments",
+      "namespaces": [
+        "livingwind_instruments"
       ],
       "resolved": false
     },
@@ -1872,6 +1908,14 @@
         "particlerain"
       ],
       "resolved": false
+    },
+    {
+      "name": "Patbox's Brewery",
+      "namespaces": [
+        "brewery"
+      ],
+      "modrinth": "https://modrinth.com/mod/brewery",
+      "resolved": true
     },
     {
       "name": "Patchouli",

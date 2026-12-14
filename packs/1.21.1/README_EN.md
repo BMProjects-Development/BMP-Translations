@@ -1,6 +1,6 @@
 # Translated mods for Minecraft 1.21.1
 
-BMP Translations currently contains translations for 357 mods and add-ons on Minecraft 1.21.1.
+BMP Translations currently contains translations for 363 mods and add-ons on Minecraft 1.21.1.
 
 The list is generated from the resource-pack sources. A platform link is shown only when the project was found there.
 
@@ -20,6 +20,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Allthemodium — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/allthemodium) · [Modrinth](https://modrinth.com/mod/allthemodium)
 - AllTheOres — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/alltheores)
 - AllTheTweaks — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/all-the-tweaks)
+- Amendments — [Modrinth](https://modrinth.com/mod/amendments)
 - Angel Ring — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/angel-ring)
 - Another Furniture
 - Apotheosis — [Modrinth](https://modrinth.com/mod/apotheosis)
@@ -64,6 +65,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Building Gadgets 2 — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/building-gadgets)
 - Bwncr
 - Byg
+- Candlelight
 - Carbonconfig
 - Cataclysm
 - Catalogue
@@ -189,6 +191,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Herbalbrews
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
+- Immersivemessages
 - Immersiveoverlays
 - ImmersiveThunder — [Modrinth](https://modrinth.com/mod/immersivethunder)
 - Industrial Foregoing: Souls
@@ -217,6 +220,8 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Lionfishapi
 - Living Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things)
 - Livingwind
+- Livingwind Balloons
+- Livingwind Instruments
 - Lychee — [Modrinth](https://modrinth.com/mod/lychee)
 - Magic Coins
 - Magic Vibe Decorations
@@ -255,6 +260,7 @@ The list is generated from the resource-pack sources. A platform link is shown o
 - Oritech Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/oritech-things)
 - Owo
 - Particlerain
+- Patbox's Brewery — [Modrinth](https://modrinth.com/mod/brewery)
 - Patchouli — [Modrinth](https://modrinth.com/mod/patchouli)
 - Paxi — [Modrinth](https://modrinth.com/mod/paxi)
 - Pet Home — [Modrinth](https://modrinth.com/mod/pet_home)

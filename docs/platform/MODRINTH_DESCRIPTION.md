@@ -30,7 +30,7 @@ BMP Translations — ресурспак, созданный командой BMP
 ### Minecraft 1.21.1
 
 <details>
-<summary>357 mods and add-ons | модов и дополнений</summary>
+<summary>363 mods and add-ons | модов и дополнений</summary>
 
 - Accessories Compat Layer
 - Actually Additions
@@ -48,6 +48,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Allthemodium — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/allthemodium) · [Modrinth](https://modrinth.com/mod/allthemodium)
 - AllTheOres — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/alltheores)
 - AllTheTweaks — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/all-the-tweaks)
+- Amendments — [Modrinth](https://modrinth.com/mod/amendments)
 - Angel Ring — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/angel-ring)
 - Another Furniture
 - Apotheosis — [Modrinth](https://modrinth.com/mod/apotheosis)
@@ -92,6 +93,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Building Gadgets 2 — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/building-gadgets)
 - Bwncr
 - Byg
+- Candlelight
 - Carbonconfig
 - Cataclysm
 - Catalogue
@@ -217,6 +219,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Herbalbrews
 - Hooked — [Modrinth](https://modrinth.com/mod/hooked)
 - Iceandfire
+- Immersivemessages
 - Immersiveoverlays
 - ImmersiveThunder — [Modrinth](https://modrinth.com/mod/immersivethunder)
 - Industrial Foregoing: Souls
@@ -245,6 +248,8 @@ BMP Translations — ресурспак, созданный командой BMP
 - Lionfishapi
 - Living Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things)
 - Livingwind
+- Livingwind Balloons
+- Livingwind Instruments
 - Lychee — [Modrinth](https://modrinth.com/mod/lychee)
 - Magic Coins
 - Magic Vibe Decorations
@@ -283,6 +288,7 @@ BMP Translations — ресурспак, созданный командой BMP
 - Oritech Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/oritech-things)
 - Owo
 - Particlerain
+- Patbox's Brewery — [Modrinth](https://modrinth.com/mod/brewery)
 - Patchouli — [Modrinth](https://modrinth.com/mod/patchouli)
 - Paxi — [Modrinth](https://modrinth.com/mod/paxi)
 - Pet Home — [Modrinth](https://modrinth.com/mod/pet_home)
