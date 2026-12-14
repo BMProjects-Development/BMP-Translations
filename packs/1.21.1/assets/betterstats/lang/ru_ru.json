@@ -1,24 +1,148 @@
 {
 	"betterstats": "Улучшенный экран статистики",
-	
-	"betterstats.hud": "HUD статистики (Бета)",
-	"betterstats.hud.entity.kills": "Убийства",
-	"betterstats.hud.entity.deaths": "Смерти",
-	"betterstats.hud.hint.add_widget": "Щёлкните правой кнопкой мыши по статистике ([Shift]+ПКМ), чтобы добавить её сюда.",
-	"betterstats.hud.hint.del_widget": "Нажмите Backspace (←), чтобы удалить запись под курсором.",
-	"betterstats.hud.hint.esc_close": "Нажмите Escape (ESC), чтобы закрыть этот экран.",
-	
-	"betterstats.gui.filters": "Фильтры",
-	"betterstats.gui.show_empty_stats": "Показывать пустые показатели",
-	"betterstats.gui.no_stats_yet": "Пока нет статистики для отображения...",
-	
-	"betterstats.gui.ctx_menu.pin_to_hud": "Закрепить на HUD (Бета)",
-	"betterstats.gui.ctx_menu.close": "Закрыть",
-	
-	"betterstats.gui.menu_bar.view": "Вид",
-	"betterstats.gui.menu_bar.view.vanilla_stats": "Показывать ванильную статистику",
-	
-	"betterstats.gui.menu_bar.about": "О моде",
-	"betterstats.gui.menu_bar.about.source": "Исходный код",
-	"betterstats.gui.menu_bar.mods_other": "Другие (моды)"
+
+	"betterstats.translators.title": "Переводчики",
+	"betterstats.contributors.title": "Участники проекта",
+	"betterstats.coming_soon": "Скоро...",
+
+
+	"commands.statistics.edit.output": "Изменена статистика «%s» для игроков: %s.",
+	"commands.statistics.clear.kick": "Ваша статистика была очищена. Чтобы изменения вступили в силу, отключитесь от мира и подключитесь снова.",
+	"commands.statistics.clear.output": "Статистика очищена у %s игроков.",
+	"commands.statistics.query.output": "У игрока %s значение показателя %s равно %s.",
+
+
+	"betterstats.stattype_phrase.minecraft.killed": "Убито",
+	"betterstats.stattype_phrase.minecraft.killed_by": "Погиб от",
+	"betterstats.stattype_phrase.morestats.damaged": "Нанесённый урон (×10)",
+	"betterstats.stattype_phrase.morestats.damaged_by": "Полученный урон (×10)",
+	"betterstats.stattype_phrase.morestats.totem_popped_by": "Спасено тотемом от",
+
+
+	"betterstats.key_binding.toggle_hud_screen": "Открыть/закрыть HUD статистики",
+
+
+	"betterstats.gui.menu_bar.menu_file": "Файл",
+	"betterstats.gui.menu_bar.menu_file.new": "Создать",
+	"betterstats.gui.menu_bar.menu_file.open": "Открыть",
+	"betterstats.gui.menu_bar.menu_file.save": "Сохранить",
+	"betterstats.gui.menu_bar.menu_file.save_as": "Сохранить как",
+	"betterstats.gui.menu_bar.menu_view": "Вид",
+	"betterstats.gui.menu_bar.menu_view.vanilla_stats": "Показывать стандартную статистику",
+	"betterstats.gui.menu_bar.menu_about": "О моде",
+	"betterstats.gui.menu_bar.menu_about.source": "Исходный код",
+	"betterstats.gui.menu_bar.menu_about.curseforge": "CurseForge",
+	"betterstats.gui.menu_bar.menu_about.modrinth": "Modrinth",
+	"betterstats.gui.menu_bar.menu_about.website": "TheCSDev",
+	"betterstats.gui.menu_bar.menu_about.youtube": "YouTube",
+	"betterstats.gui.menu_bar.menu_about.kofi": "Ko-Fi",
+	"betterstats.gui.menu_bar.menu_about.discord": "Discord",
+	"betterstats.gui.menu_bar.menu_stats_sharing": "Обмен статистикой",
+
+	"betterstats.api.client.gui.stats.panel.gameprofilepanel.uuid": "UUID",
+
+	"betterstats.api.client.gui.stats.panel.statfilterspanel.filters": "Фильтры",
+	"betterstats.api.client.gui.stats.panel.statfilterspanel.show_empty_stats": "Показывать пустые показатели",
+	"betterstats.api.client.gui.stats.panel.statfilterspanel.no_filters_question": "Нет фильтров?",
+
+	"betterstats.api.util.enumerations.filtergroupby.default": "По умолчанию",
+	"betterstats.api.util.enumerations.filtergroupby.mod": "По моду",
+
+	"betterstats.api.client.gui.stats.widget.playerbadgestatwidget.obtained": "Получено",
+	"betterstats.api.client.gui.stats.widget.generalstatwidget.value": "Значение",
+
+	"betterstats.client.gui.stats.panel.statstabpanel.no_stats_yet": "Пока нет статистики для отображения...",
+	"betterstats.client.gui.stats.panel.statstabpanel.seed_sha256": "Сид (SHA-256)",
+
+	"betterstats.config.debug_mode": "Режим отладки",
+	"betterstats.config.gui_smooth_scroll": "Плавная прокрутка интерфейса",
+	"betterstats.config.gui_smooth_scroll.tooltip": "При включении прокрутка панелей статистики будет плавно анимироваться. Отключите эту настройку, если у вас слабое устройство или прокрутка колёсиком мыши совсем не работает.",
+	"betterstats.config.gui_mob_follow_cursor": "Мобы в интерфейсе следят за курсором",
+	"betterstats.config.trust_all_servers_bss_net": "Автоматически включать сетевое взаимодействие BetterStats",
+	"betterstats.config.trust_all_servers_bss_net.tooltip": "Если этот мод установлен на сервере, становятся доступны дополнительные функции. Сетевой протокол «betterstats» используется для связи сервера с клиентом. Если настройка включена, клиент будет автоматически сообщать серверу о наличии у него BetterStats, когда это применимо. Если отключена, при каждом подключении к серверу это придётся делать вручную.",
+	"betterstats.config.allow_stats_sharing": "Разрешить обмен статистикой",
+	"betterstats.config.allow_stats_sharing.tooltip": "Позволяет серверу передавать вашу статистику третьим лицам, например другим игрокам на сервере. Учтите, что владелец сервера может изменить его настройки так, чтобы игнорировать это предпочтение. Это не должно происходить, но технически такая возможность существует.",
+	"betterstats.config.register_commands": "Регистрировать команды",
+	"betterstats.config.enable_sas": "Включить систему объявлений о достижениях статистики",
+	"betterstats.config.wide_stats_panel": "Широкая панель статистики",
+	"betterstats.config.wide_stats_panel.tooltip": "Я заплатил за весь монитор — значит, буду использовать весь монитор.",
+	"betterstats.config.centered_stats_panel": "Центрировать панель статистики",
+	"betterstats.config.centered_stats_panel.tooltip": "При включении панель статистики (то есть весь интерфейс) размещается по центру экрана.\nНе действует, если включена настройка «Широкая панель статистики».",
+	"betterstats.config.update_itemgroups_onjoin": "Обновлять группы предметов при входе",
+	"betterstats.config.update_itemgroups_onjoin.tooltip": "Для повышения производительности и правильной группировки предметов мод по умолчанию автоматически обновляет группы предметов при каждом входе в игру. Если отключить эту настройку, игра будет делать это при открытии инвентаря.\n\nОтключите настройку, если такое поведение нежелательно или вызывает проблемы совместимости. В этом случае предметы на экране статистики могут отображаться без группировки.",
+	"betterstats.config.hide_player_info": "Скрывать информацию об игроке",
+	"betterstats.config.hide_player_info.tooltip": "Скрывает информацию об игроке на экране статистики.",
+
+	"betterstats.player_badge.dedication.title": "Преданность",
+	"betterstats.player_badge.dedication.description": "Вы проявили настоящую преданность! Вы провели в этом мире не менее 12 дней (288 часов).",
+	"betterstats.player_badge.loyalty.title": "Верность",
+	"betterstats.player_badge.loyalty.description": "Ваша верность заслуживает уважения! Вы провели в этом мире не менее 24 дней (576 часов).",
+	"betterstats.player_badge.the_next_generation.title": "Следующее поколение",
+	"betterstats.player_badge.the_next_generation.description": "Вы держали в руках символ величайшей победы — яйцо дракона.",
+	"betterstats.player_badge.adventurous_traveler.title": "Отважный путешественник",
+	"betterstats.player_badge.adventurous_traveler.description": "Через высокие горы и глубокие долины вы прошли большой путь, собрав немало историй. В поисках невиданных красот и нерассказанных легенд вы измеряли расстояния золотыми блоками. И вот однажды вы увидели это...\n\nВы преодолели не менее 727 000 блоков.",
+	"betterstats.player_badge.perennial_survivor.title": "Вечный выживший",
+	"betterstats.player_badge.perennial_survivor.description": "Вам удалось обмануть смерть — пока что. Сможете ли вы и дальше избегать неизбежного?\n\nВы выживали не менее 12 часов.",
+
+
+	"betterstats.gui.hud_screen": "HUD статистики",
+	"betterstats.gui.hud_screen.pin_stat": "Закрепить показатель на HUD",
+	"betterstats.gui.hud_screen.live_stats_toggle": "Включить/выключить обновление показателей HUD в реальном времени",
+	"betterstats.gui.hud_screen.tutorial_1": "Щёлкните правой кнопкой мыши по показателю ([Shift]+ПКМ), чтобы добавить его сюда.",
+	"betterstats.gui.hud_screen.tutorial_2": "Щёлкните правой кнопкой мыши по записи HUD, чтобы изменить или удалить её.",
+	"betterstats.gui.hud_screen.tutorial_3": "Нажмите Escape (ESC), чтобы закрыть этот экран.",
+
+	"betterstats.network.betterstatsnetworkhandler.toggle_tooltip": "Включить/выключить соединение с сервером BetterStats",
+	"betterstats.network.betterstatsnetworkhandler.consent_warning": "ВАЖНО:\nВключив эту функцию, вы сообщите серверу, что используете изменённый клиент с установленным BetterStats. Для защиты конфиденциальности не используйте её на серверах, где модифицированные клиенты или этот мод могут быть запрещены.\n\nЭта функция открывает доступ к дополнительным возможностям, которые работают, если мод установлен и на сервере.",
+	"betterstats.network.betterstatsnetworkhandler.s3ps_tooltip": "Просмотреть статистику из других источников",
+
+
+	"betterstats.sas.first_mine": "%s впервые добыл(а) %s.",
+	"betterstats.sas.first_craft": "%s впервые создал(а) %s.",
+	"betterstats.sas.first_death": "%s впервые погиб(ла).",
+	"betterstats.sas.first_death.hc1": "%s впервые погиб(ла). Зато, скорее всего, это больше не повторится.",
+	"betterstats.sas.first_kill": "%s впервые убил(а) %s.",
+	"betterstats.sas.first_death_to": "%s впервые погиб(ла) от %s.",
+	"betterstats.sas.custom": "%s увеличил(а) показатель «%s» до %s.",
+
+
+	"betterstats.gui.tpsbs": "Просмотр статистики из сторонних источников",
+	"betterstats.gui.tpsbs.description": "Интерфейс для просмотра статистики из других источников, например статистики других игроков.",
+	"betterstats.gui.tpsbs.tab.ssps": "Поиск игроков на этом сервере",
+	"betterstats.gui.tpsbs.tab.ssps.description": "Позволяет просматривать список игроков на текущем сервере и запрашивать у сервера их статистику.",
+	"betterstats.gui.tpsbs.tab.ssps.requirements": "Для работы этой функции у вас и на сервере должна быть установлена последняя (желательно одинаковая) версия мода.",
+	"betterstats.gui.tpsbs.tab.ssps.player_not_found": "Сервер не смог найти игрока с указанным именем.\n\nПеред повторной попыткой убедитесь, что выполнены следующие условия:\n1. Имя написано правильно, включая регистр букв.\n2. Запрашиваемый игрок находится в сети.\n3. У запрашиваемого игрока установлен этот мод.\n4. Запрашиваемый игрок разрешил обмен статистикой в настройках мода.",
+
+	"betterstats.gui.tpsbs.tab.qs": "Быстрый обмен",
+	"betterstats.gui.tpsbs.tab.qs.description": "Позволяет одним нажатием кнопки быстро поделиться своей статистикой с любым пользователем этого мода, независимо от его местоположения.",
+	"betterstats.gui.tpsbs.tab.qs.tos_notice": "Функция быстрого обмена использует серверы разработчика мода. Поэтому на неё распространяются условия использования и политика конфиденциальности разработчика.",
+	"betterstats.gui.tpsbs.tab.qs.abuse_notice": "Для предотвращения спама и злоупотреблений могут действовать ограничения частоты запросов и другие ограничения.",
+	"betterstats.gui.tpsbs.tab.qs.step_1": "§eШаг 1:\n§7Нажмите кнопку, чтобы быстро отправить файл статистики, который вы сейчас просматриваете. После загрузки файла вы получите код быстрого обмена.",
+	"betterstats.gui.tpsbs.tab.qs.step_2": "§eШаг 2:\n§7Получатель должен ввести код быстрого обмена и нажать кнопку, чтобы скачать и просмотреть переданную статистику.",
+	"betterstats.gui.tpsbs.tab.qs.step_2.enter_qscode": "Введите код быстрого обмена",
+
+
+	"betterstats.gui.qs_screen.upload.title": "Загрузка статистики для быстрого обмена...",
+	"betterstats.gui.qs_screen.upload.stage_n1": "Не удалось загрузить статистику",
+	"betterstats.gui.qs_screen.upload.stage_0": "Подготовка к загрузке статистики...",
+	"betterstats.gui.qs_screen.upload.stage_1": "Получение адресов API BetterStats...",
+	"betterstats.gui.qs_screen.upload.stage_2": "Получение адреса API для загрузки в облако...",
+	"betterstats.gui.qs_screen.upload.stage_3": "Загрузка статистики в облако...",
+	"betterstats.gui.qs_screen.upload.stage_4": "Готово. Ваш код быстрого обмена: %s",
+
+	"betterstats.gui.qs_screen.download.title": "Скачивание статистики для быстрого обмена...",
+	"betterstats.gui.qs_screen.download.stage_n1": "Не удалось скачать статистику",
+	"betterstats.gui.qs_screen.download.stage_0": "Подготовка к скачиванию статистики...",
+	"betterstats.gui.qs_screen.download.stage_1": "Получение адресов API BetterStats...",
+	"betterstats.gui.qs_screen.download.stage_2": "Получение адреса API для скачивания из облака...",
+	"betterstats.gui.qs_screen.download.stage_3": "Скачивание статистики из облака...",
+	"betterstats.gui.qs_screen.download.stage_4": "Готово. Загрузка скачанной статистики...",
+
+	"betterstats.gui.qs_screen.err.cmmn.fau.generic": "Не удалось получить адреса API BSS.",
+	"betterstats.gui.qs_screen.err.cmmn.fau.missing_url": "Адреса API BSS не заданы или отсутствуют.\nДополнительные сведения приведены ниже (только на en_us):\n%s",
+	"betterstats.gui.qs_screen.err.cmmn.fau.http_non200": "Не удалось получить адреса API BSS. Ответ сервера:\n%s",
+	"betterstats.gui.qs_screen.err.upld.guu.http_non200": "Не удалось создать URL для загрузки файла статистики. Ответ сервера:\n%s",
+	"betterstats.gui.qs_screen.err.upld.act.http_non200": "Не удалось загрузить файл статистики. Ответ сервера:\n%s",
+	"betterstats.gui.qs_screen.err.dwnl.gdu.http_non200": "Не удалось создать URL для скачивания файла статистики. Ответ сервера:\n%s",
+	"betterstats.gui.qs_screen.err.dwnl.act.http_non200": "Не удалось скачать файл статистики. Ответ сервера:\n%s"
 }

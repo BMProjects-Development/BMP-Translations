@@ -1,0 +1,9 @@
+{
+  "message.livingwind.balloon_mob_full": "У этого моба уже столько шариков, сколько он может унести.",
+  "subtitles.livingwind.balloon_pop": "Шарик лопается",
+  "subtitles.livingwind.balloon_bump": "Шарики сталкиваются",
+  "entity.livingwind.loose_balloons": "Отвязавшиеся шарики",
+  "item.livingwind.kite": "Воздушный змей",
+  "entity.livingwind.kite": "Воздушный змей",
+  "block.livingwind.flag": "Флаг"
+}
