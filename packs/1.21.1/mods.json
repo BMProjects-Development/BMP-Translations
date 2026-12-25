@@ -146,6 +146,14 @@
       "resolved": false
     },
     {
+      "name": "Apollib",
+      "namespaces": [
+        "apollib"
+      ],
+      "modrinth": "https://modrinth.com/mod/apollib",
+      "resolved": true
+    },
+    {
       "name": "Apotheosis",
       "namespaces": [
         "apotheosis"
@@ -244,6 +252,13 @@
       "name": "Arts And Crafts",
       "namespaces": [
         "arts_and_crafts"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Asphodel API",
+      "namespaces": [
+        "asphodel_api"
       ],
       "resolved": false
     },
@@ -573,6 +588,13 @@
       "resolved": false
     },
     {
+      "name": "Cloth Config2",
+      "namespaces": [
+        "cloth-config2"
+      ],
+      "resolved": false
+    },
+    {
       "name": "CodeChicken Lib",
       "namespaces": [
         "codechickenlib"
@@ -890,6 +912,14 @@
       "resolved": false
     },
     {
+      "name": "Dungeon Config",
+      "namespaces": [
+        "dungeonconfig"
+      ],
+      "modrinth": "https://modrinth.com/mod/dungeonconfig",
+      "resolved": true
+    },
+    {
       "name": "Dungeon Difficulty",
       "namespaces": [
         "dungeon_difficulty"
@@ -1121,6 +1151,13 @@
       "resolved": false
     },
     {
+      "name": "Fabric Data Attachment API V1",
+      "namespaces": [
+        "fabric-data-attachment-api-v1"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Fadingnightvision",
       "namespaces": [
         "fadingnightvision"
@@ -1170,6 +1207,14 @@
         "fieldguide"
       ],
       "resolved": false
+    },
+    {
+      "name": "Flywheel (Legacy)",
+      "namespaces": [
+        "flywheel"
+      ],
+      "modrinth": "https://modrinth.com/mod/flywheel",
+      "resolved": true
     },
     {
       "name": "Fmtt",
@@ -1582,6 +1627,14 @@
       "resolved": false
     },
     {
+      "name": "libIPN",
+      "namespaces": [
+        "libipn"
+      ],
+      "modrinth": "https://modrinth.com/mod/libipn",
+      "resolved": true
+    },
+    {
       "name": "LibTooltips",
       "namespaces": [
         "libtooltips"
@@ -1622,6 +1675,13 @@
       "name": "Livingwind Instruments",
       "namespaces": [
         "livingwind_instruments"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Loot Journal",
+      "namespaces": [
+        "loot_journal"
       ],
       "resolved": false
     },
@@ -1721,6 +1781,21 @@
         "mekanismgenerators"
       ],
       "resolved": false
+    },
+    {
+      "name": "Mezz Config",
+      "namespaces": [
+        "mezz_config"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "MidnightLib",
+      "namespaces": [
+        "midnightlib"
+      ],
+      "modrinth": "https://modrinth.com/mod/midnightlib",
+      "resolved": true
     },
     {
       "name": "Mob Grinding Utils",
@@ -1990,6 +2065,13 @@
       "name": "Productivefarming",
       "namespaces": [
         "productivefarming"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Productivelib",
+      "namespaces": [
+        "productivelib"
       ],
       "resolved": false
     },
@@ -2340,6 +2422,13 @@
       "modrinth": "https://modrinth.com/mod/sound"
     },
     {
+      "name": "Spectrelib",
+      "namespaces": [
+        "spectrelib"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Spider Overhaul",
       "namespaces": [
         "spider_overhaul"
@@ -2443,6 +2532,13 @@
       "resolved": false
     },
     {
+      "name": "Tinymultiblocklib",
+      "namespaces": [
+        "tinymultiblocklib"
+      ],
+      "resolved": false
+    },
+    {
       "name": "Titanium",
       "namespaces": [
         "titanium"
@@ -2484,6 +2580,13 @@
       "name": "Travel Friendly Food",
       "namespaces": [
         "travel_friendly_food"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "Trender",
+      "namespaces": [
+        "trender"
       ],
       "resolved": false
     },
@@ -2570,6 +2673,13 @@
       "modrinth": "https://modrinth.com/mod/waystones",
       "resolved": true,
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/waystones"
+    },
+    {
+      "name": "Wdutils",
+      "namespaces": [
+        "wdutils"
+      ],
+      "resolved": false
     },
     {
       "name": "Wildernature",

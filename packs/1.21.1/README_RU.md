@@ -1,6 +1,6 @@
 # Переведённые моды для Minecraft 1.21.1
 
-BMP Translations содержит переводы для 363 модов и дополнений на Minecraft 1.21.1.
+BMP Translations содержит переводы для 378 модов и дополнений на Minecraft 1.21.1.
 
 Список создаётся автоматически из исходников ресурспака. Ссылка на площадку отображается только тогда, когда проект на ней найден.
 
@@ -23,6 +23,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Amendments — [Modrinth](https://modrinth.com/mod/amendments)
 - Angel Ring — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/angel-ring)
 - Another Furniture
+- Apollib — [Modrinth](https://modrinth.com/mod/apollib)
 - Apotheosis — [Modrinth](https://modrinth.com/mod/apotheosis)
 - Apothic Attributes
 - Apothic Compats
@@ -37,6 +38,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Ars Ocultas
 - Artifacts — [Modrinth](https://modrinth.com/mod/artifacts)
 - Arts And Crafts
+- Asphodel API
 - AStages — [Modrinth](https://modrinth.com/mod/astages)
 - Atmospheric — [Modrinth](https://modrinth.com/mod/atmospheric)
 - Avaritia
@@ -80,6 +82,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Chisel — [Modrinth](https://modrinth.com/mod/psejas-chisel)
 - Chisel + Chipped Integration
 - Christmas Culinary Decorations
+- Cloth Config2
 - CodeChicken Lib — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8)
 - Cognition — [Modrinth](https://modrinth.com/mod/cognition)
 - Collective — [Modrinth](https://modrinth.com/mod/collective)
@@ -123,6 +126,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Drippyloadingscreen
 - Dsurround
 - Dummmmmmy
+- Dungeon Config — [Modrinth](https://modrinth.com/mod/dungeonconfig)
 - Dungeon Difficulty
 - Dungeons Arise
 - Durability Tooltip — [Modrinth](https://modrinth.com/mod/durabilitytooltip)
@@ -154,6 +158,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Exposure — [Modrinth](https://modrinth.com/mod/exposure)
 - Extendedae
 - Extremesoundmuffler
+- Fabric Data Attachment API V1
 - Fadingnightvision
 - Fancy Tab Sections — [Modrinth](https://modrinth.com/mod/fancytabsections)
 - Fancy World Animations [FWA] — [Modrinth](https://modrinth.com/mod/fwa)
@@ -161,6 +166,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Fastbench
 - Fastpaintings
 - Fieldguide
+- Flywheel (Legacy) — [Modrinth](https://modrinth.com/mod/flywheel)
 - Fmtt
 - Forbidden and Arcanus — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus)
 - Fragmentum — [Modrinth](https://modrinth.com/mod/fragmentum)
@@ -216,12 +222,14 @@ BMP Translations содержит переводы для 363 модов и до
 - Lava Fishing — [Modrinth](https://modrinth.com/mod/lavafishing)
 - Leaderboards
 - Lfpirates
+- libIPN — [Modrinth](https://modrinth.com/mod/libipn)
 - LibTooltips — [Modrinth](https://modrinth.com/mod/libtooltips)
 - Lionfishapi
 - Living Things — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/living-things)
 - Livingwind
 - Livingwind Balloons
 - Livingwind Instruments
+- Loot Journal
 - Lychee — [Modrinth](https://modrinth.com/mod/lychee)
 - Magic Coins
 - Magic Vibe Decorations
@@ -235,6 +243,8 @@ BMP Translations содержит переводы для 363 модов и до
 - Mekanism — [Modrinth](https://modrinth.com/mod/mekanism)
 - Mekanism Unleashed
 - Mekanismgenerators
+- Mezz Config
+- MidnightLib — [Modrinth](https://modrinth.com/mod/midnightlib)
 - Mob Grinding Utils
 - Mod Menu
 - Modernworldcreation
@@ -271,6 +281,7 @@ BMP Translations содержит переводы для 363 модов и до
 - PolyLib — [Modrinth](https://modrinth.com/mod/polylib)
 - Productive Bees — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/productive-bees) · [Modrinth](https://modrinth.com/mod/productivebees)
 - Productivefarming
+- Productivelib
 - Quark — [Modrinth](https://modrinth.com/mod/quark)
 - Reanimal
 - Rechiseled — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rechiseled) · [Modrinth](https://modrinth.com/mod/rechiseled)
@@ -318,6 +329,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Soulplied Energistics
 - Sound Physics Remastered
 - Sounds — [Modrinth](https://modrinth.com/mod/sound)
+- Spectrelib
 - Spider Overhaul
 - StarbuncleMania
 - Statuseffectbars
@@ -332,12 +344,14 @@ BMP Translations содержит переводы для 363 модов и до
 - Thaumic Decoration
 - The Bakery Modpack — [Modrinth](https://modrinth.com/mod/bakery)
 - Tiab
+- Tinymultiblocklib
 - Titanium — [Modrinth](https://modrinth.com/mod/titanium)
 - Toast Control — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/toast-control)
 - Tooltipoverhaul
 - Toxony — [Modrinth](https://modrinth.com/mod/toxony)
 - Trashcans
 - Travel Friendly Food
+- Trender
 - Trophymanager
 - Twilight Delight — [Modrinth](https://modrinth.com/mod/twilightdelight)
 - Ultimine — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine)
@@ -349,6 +363,7 @@ BMP Translations содержит переводы для 363 модов и до
 - Voltaic — [Modrinth](https://modrinth.com/mod/voltaic)
 - Wavy Water — [Modrinth](https://modrinth.com/mod/waves)
 - Waystones — [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waystones) · [Modrinth](https://modrinth.com/mod/waystones)
+- Wdutils
 - Wildernature
 - Windy — [Modrinth](https://modrinth.com/mod/windy)
 - Witcher Rpg
