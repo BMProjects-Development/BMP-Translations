@@ -177,6 +177,7 @@
   "gui.c.temperature.temperate": "Умеренно",
   "gui.c.temperature.heat_stroke": "Тепловой удар",
   "gui.c.temperature.frostbite": "Обморожение",
+  "gui.c.temperature.icy": "Морозно",
   "gui.c.temperature.normal": "Нормально",
   "gui.c.direction.north": "Север",
   "gui.c.direction.east": "Восток",

@@ -1,0 +1,5 @@
+{
+  "asphodel_api.config.enabled": "Включено",
+  "asphodel_api.config.disabled": "Отключено",
+  "asphodel_api.config.reset": "Сбросить"
+}

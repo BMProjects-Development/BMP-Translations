@@ -1,0 +1,13 @@
+{
+  "modmenu.descriptionTranslation.trender": "Мультиверсионная библиотека рендеринга на основе CottonMC LibGui",
+  "text.trender.name": "Trender",
+  "text.trender.tab.general_options": "Параметры",
+  "text.trender.style": "Стиль интерфейса",
+  "text.trender.style.tooltip": "Изменяет стиль интерфейса для всех модов от tr7zw.",
+  "text.trender.style.MODERN": "Современный",
+  "text.trender.style.MODERN_DARK": "Тёмный современный",
+  "text.trender.style.VANILLA_OLD": "Старый ванильный",
+  "text.trender.style.VANILLA_MODERN": "Современный ванильный",
+  "text.trender.sendstacktraces": "Отправлять трассировки стека",
+  "text.trender.sendstacktraces.tooltip": "Если включено, трассировки стека в логе или при сбоях игры, содержащие ссылки на моды от tr7zw, будут отправляться автору мода через Sentry (Sentry.io), чтобы быстрее исправлять ошибки. Никакая личная информация не собирается и не отправляется. (Перезапустите игру после включения)"
+}
